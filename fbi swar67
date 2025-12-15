@@ -1,0 +1,20 @@
+local Players = game:GetService("Players")
+
+Players.PlayerAdded:Connect(function(player)
+	-- Wait for Playerdata folder
+	local playerData = player:WaitForChild("Playerdata")
+	
+	-- Wait for Swat value
+	local swatValue = playerData:WaitForChild("Swat")
+
+	-- Force Swat ON
+	swatValue.Value = true
+end)
+local Players = game:GetService("Players")
+
+local player = game.Players.LocalPlayer
+local playerData = player:WaitForChild("Playerdata")
+local fbi = playerData:WaitForChild("FBI")
+
+fbi.Value = true
+
